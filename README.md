@@ -181,3 +181,12 @@ Pull requests and suggestions are welcome. Found a bug or have an idea? Open an 
 المشروع مرخّص تحت [MIT License](./LICENSE).
 
 This project is licensed under the [MIT License](./LICENSE).
+
+---
+
+## Key Technologies & Concepts
+
+• LLM Application Development: Built an end-to-end Retrieval-Augmented Generation (RAG) assistant powered by Large Language Models.
+• Vector Search & Embeddings: Implemented semantic and Vector Search using ChromaDB and Sentence Transformers for accurate context retrieval.
+• Guardrails & Prompt Engineering: Designed strict system prompts and Guardrails to prevent hallucinations and ensure responses rely solely on verified artifact data.
+• LLM Evaluation: Evaluated response accuracy, relevance, and failure cases using structured test queries and automated testing with pytest.
